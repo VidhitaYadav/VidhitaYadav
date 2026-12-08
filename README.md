@@ -128,7 +128,7 @@
 
 - Solved `300+ DSA problems` across LeetCode, GeeksforGeeks, and Codeforces
 - Smart India Hackathon `2025` participant
-- Book chapter proposal accepted by `IGI Global (2026)` on hybrid ResNet50-CNN based chest X-ray disease classification
+- Research Paper Presentation, CISES-2026 (4th International Conference on Intelligent and Secure Engineering Solutions), GL Bajaj Institute, Greater Noida, Dec 2026 contributed ”Hybrid ResNet50-CNN Transfer Learning Model for Multi-Class Chest X-Ray Disease Classification
 
 <div align="center">
   <img src="https://leetcard.jacoblin.cool/Vi_dhi_ta?theme=dark&font=Roboto&ext=heatmap" alt="LeetCode Stats" width="350" />

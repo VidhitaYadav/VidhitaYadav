@@ -127,7 +127,7 @@
 
 ## Achievements
 
-- Solved `300+ DSA problems` across LeetCode, GeeksforGeeks, and Codeforces
+- Solved `400+ DSA problems` across LeetCode, GeeksforGeeks, and Codeforces
 - Smart India Hackathon `2025` participant
 - Research Paper Presentation, CISES-2026 (4th International Conference on Intelligent and Secure Engineering Solutions), GL Bajaj Institute, Greater Noida, Dec 2026 Presented/contributed ”Hybrid ResNet50-CNN Transfer Learning Model for Multi-Class Chest X-Ray Disease Classification
 

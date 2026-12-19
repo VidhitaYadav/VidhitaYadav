@@ -14,7 +14,7 @@
 - Interested in `AI/ML`, `deep learning`, `NLP`,`Gen AI` and `backend systems`
 - Built projects using `FastAPI`, `Node.js`, `Express.js`, `PyTorch`, `TensorFlow`, and `Gradio`
 - 🏆 [HCLTech AI & ML Project-Based Internship](https://www.linkedin.com/feed/update/urn:li:activity:7475242175094738944/) — Completed a 3-month internship with hands-on AI/ML project development.
-- Research Paper Presentation, CISES-2026 (4th International Conference on Intelligent and Secure Engineering Solutions), GL Bajaj Institute, Greater Noida, Dec 2026 Presented/contributed ”Hybrid ResNet50-CNN Transfer Learning Model for Multi-Class Chest X-Ray Disease Classification
+- Research Paper Presentation, CISES-2026 (4th International Conference on Intelligent and Secure Engineering Solutions), GL Bajaj Institute, Greater Noida, Dec 2026 Presented/contributed ”Hybrid ResNet50-CNN Transfer Learning Model for Multi-Class Chest X-Ray Disease Classification"
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VidhitaYadav&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d1117&title_color=9B59B6" alt="Top Languages" />
